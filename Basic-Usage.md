@@ -20,7 +20,7 @@ This should be pretty self-explanatory. Double press these to double the speed o
 
 Toggle Loop Mode.
 
-See also: {TO DO}
+See also: Shift Controls
 
 ## Record
 
