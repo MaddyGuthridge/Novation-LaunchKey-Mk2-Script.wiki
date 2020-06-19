@@ -1,0 +1,59 @@
+When this script is running, the controller can be used to control many aspects of FL Studio. Many controls are context-specific and are only accessible when certain windows or menus are active. All basic controls are listed on this page. For controls specific to a window, see the page for that window.
+
+# Universal Controls
+
+The following controls are accessible at any time unless they are overridden by the control handler for a window or plugin.
+
+## Play
+
+Play or pause transport.
+
+## Stop
+
+Stop transport and return to starting position. Double press to stop all sounds.
+
+## Fast-forward / Rewind
+
+This should be pretty self-explanatory. Double press these to double the speed of movement.
+
+## Loop
+
+Toggle Loop Mode.
+
+See also: {TO DO}
+
+## Record
+
+Toggle Recording.
+
+## Track [Next / Previous]
+
+Generic next/previous button. Used to change channels in the channel rack and mixer, as well as navigate presets in some plugins.
+
+# Shift Controls
+
+In `config.py`, a shift button can be set (`SHIFT_BUTTON`). By default, this is the loop button. Holding this while pressing other buttons can produce alternative actions, which are listed below.
+
+## Window Switcher
+
+When the shift button is pressed, some drum pads light up. Pressing these buttons switches FL Studio windows as listed below:
+
+ - Top right [Purple]: Previous/next window (equivalent to pressing Shift+Tab / Tab on a computer keyboard)
+
+1. Green: Switch to Playlist
+
+2. Red: Switch to Channel rack
+
+3. Pink: Switch to Piano roll
+
+4. Light blue: Switch to Mixer
+
+5. Orange: Switch to Browser
+
+# Passive Controls
+
+Some controls don't require interaction to function. They are listed here.
+
+## Beat Indicator
+
+When FL Studio's transport is playing, the upper button flashes with the beat. The colour changes based on the current loop mode.
