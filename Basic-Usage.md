@@ -57,3 +57,25 @@ Some controls don't require interaction to function. They are listed here.
 ## Beat Indicator
 
 When FL Studio's transport is playing, the upper button flashes with the beat. The colour changes based on the current loop mode.
+
+# Other Controls
+
+## Menu Helper
+
+When a right-click or drop-down menu is active, the drum pad can be used to navigate the menu.
+
+### Light Blue
+
+Navigate up/down
+
+### Purple
+
+Navigate left/right
+
+### Red
+
+Close the current menu
+
+### Green
+
+Accept the selected option
