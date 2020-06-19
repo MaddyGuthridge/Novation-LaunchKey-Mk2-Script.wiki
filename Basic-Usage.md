@@ -20,7 +20,7 @@ This should be pretty self-explanatory. Double press these to double the speed o
 
 Toggle Loop Mode.
 
-See also: Shift Controls
+See also: [Shift Controls](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage#shift-controls)
 
 ## Record
 
