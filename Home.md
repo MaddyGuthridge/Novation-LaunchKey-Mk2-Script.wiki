@@ -1,3 +1,9 @@
 # Welcome to the Novation LaunchKey Mk2 Script wiki!
 
-This wiki should outline how to use the controller with FL Studio to streamline and improve your music-making process.
+This wiki outlines how to use the controller with FL Studio to streamline and improve your music-making process.
+
+# Quick Links:
+
+ - [Installation and Set-up](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Installation-and-Set-up)
+
+ - [Basic Usage](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage)
