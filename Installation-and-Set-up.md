@@ -1,5 +1,7 @@
 ### In order to set up the controller script, please follow these instructions:
 
+Note: In order to recieve automatic updates through GitHub, follow the instructions listed [here](https://forum.image-line.com/viewtopic.php?f=1994&t=230377)
+
 1. Download the latest [release](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/releases).
 
 2. Copy the script's folder to your `/Image-Line/FL Studio/Settings/Hardware/` directory.
