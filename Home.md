@@ -7,3 +7,5 @@ This wiki outlines how to use the controller with FL Studio to streamline and im
  - [Installation and Set-up](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Installation-and-Set-up)
 
  - [Basic Usage](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage)
+
+ - [Troubleshooting](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Troubleshooting)
