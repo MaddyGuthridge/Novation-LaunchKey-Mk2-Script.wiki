@@ -1,5 +1,7 @@
 ### In order to set up the controller script, please follow these instructions:
 
+This script currently requires at least FL Studio 20.7.1. You may need to install a [release candidate](https://forum.image-line.com/viewtopic.php?f=100&t=231475) from the Image-Line Forums.
+
 Note: In order to recieve automatic updates through GitHub, follow the instructions listed [here](https://forum.image-line.com/viewtopic.php?f=1994&t=230377)
 
 1. Download the latest [release](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/releases).
@@ -12,9 +14,11 @@ Note: In order to recieve automatic updates through GitHub, follow the instructi
 
      - Device: `MIDIIN2 (Launchkey MK2 49)`; Controller: `LaunchKey Mk2 Extension (user)`
 
-4. In the script's folder, open `config.py` and edit the constants `DEVICE_PORT_BASIC` and `DEVICE_PORT_EXTENDED` to match those shown in FL Studio. Save and close the file.
+4. In the script's folder, open `config.py` in any text editor (not in the Python interpreter) and edit the constants `DEVICE_PORT_BASIC` and `DEVICE_PORT_EXTENDED` to match those shown in FL Studio. Save and close the file.
 
-5. Restart FL Studio. A light pattern should appear, indicating a successful connection.
+5. Restart FL Studio. A rainbow-coloured light pattern should appear, indicating a successful connection. If this doesn't occur, please check the script outputs for any warnings/errors that may have occurred. You may need to update FL Studio.
+
+
 
 The set-up process is now complete.
 
