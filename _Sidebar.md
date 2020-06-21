@@ -13,3 +13,7 @@
      - [Plugin-Specific Event Handlers](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Specific-Event-Handlers)
 
          - [FPC](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FPC-Plugin-Handler)
+
+ - [Troubleshooting](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Troubleshooting)
+
+ - [Creating an issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Creating-Bug-Reports)
