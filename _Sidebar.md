@@ -9,3 +9,7 @@
      - [Mixer](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Mixer)
 
      - [Browser](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Browser)
+
+     - [Plugin-Specific Event Handlers](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Specific-Event-Handlers)
+
+         - [FPC](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FPC-Plugin-Handler)
