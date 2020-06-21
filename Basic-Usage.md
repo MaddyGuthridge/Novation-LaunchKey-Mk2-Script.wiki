@@ -50,6 +50,10 @@ When the shift button is pressed, some drum pads light up. Pressing these button
 
 5. Orange: Switch to Browser
 
+# Plugin-Specific Controls
+
+See [the main article](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Specific-Event-Handlers)
+
 # Passive Controls
 
 Some controls don't require interaction to function. They are listed here.
