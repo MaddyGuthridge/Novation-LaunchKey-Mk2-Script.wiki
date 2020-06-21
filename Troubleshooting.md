@@ -10,4 +10,4 @@ If you are running into issues using your controller, please use this guide to a
 
 [I'll add some more help with troubleshooting later.]
 
-If something seems broken, please don't hesitate to open an [issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/issues) on the GitHub page. See the Wiki guide for [creating an issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Creating-Issues-for-this-Script).
+If something seems broken, please don't hesitate to open an [issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/issues) on the GitHub page. See the Wiki guide for [creating an issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Creating-Bug-Reports).
