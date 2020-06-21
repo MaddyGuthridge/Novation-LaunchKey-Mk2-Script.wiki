@@ -8,7 +8,7 @@ Make some noise on [this post](https://forum.image-line.com/viewtopic.php?f=1994
 
 # Built-In Plugin Handlers
 
- - FPC (Fruity Pad Controller)
+ - [FPC (Fruity Pad Controller)](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FPC-Plugin-Handler)
 
 # Writing Custom Plugin Handlers for your own Plugins
 
