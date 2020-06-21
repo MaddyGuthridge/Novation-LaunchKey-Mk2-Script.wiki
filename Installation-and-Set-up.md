@@ -28,6 +28,6 @@ The set-up process is now complete.
 
 # Images
 
-Figure 1: The Extract Location on Windows
+## Figure 1: The Extract Location on Windows
 
 ![A screenshot of Windows Explorer showing the location where the script should be extracted.](https://i.imgur.com/yQFEFZI.png)
