@@ -2,7 +2,7 @@
 
 This script currently requires at least FL Studio 20.7.1. You may need to install a [release candidate](https://forum.image-line.com/viewtopic.php?f=100&t=231475) from the Image-Line Forums.
 
-Note: In order to recieve automatic updates through GitHub, follow the instructions listed [here](https://forum.image-line.com/viewtopic.php?f=1994&t=230377)
+Note: In order to receive automatic updates through GitHub, follow the instructions listed [here](https://forum.image-line.com/viewtopic.php?f=1994&t=230377)
 
 1. Download the latest [release](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/releases).
 
