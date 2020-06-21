@@ -4,7 +4,7 @@ This script currently requires at least FL Studio 20.7.1. You may need to instal
 
 Note: In order to receive automatic updates through GitHub, follow the instructions listed [here](https://forum.image-line.com/viewtopic.php?f=1994&t=230377)
 
-1. Download the latest [release](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/releases).
+1. Download the latest script [release](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/releases).
 
 2. Copy the script's folder to your `/Image-Line/FL Studio/Settings/Hardware/` directory.
 
