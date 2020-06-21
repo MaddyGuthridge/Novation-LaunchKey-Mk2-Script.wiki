@@ -6,7 +6,7 @@ Note: In order to receive automatic updates through GitHub, follow the instructi
 
 1. Download the latest script [release](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/releases).
 
-2. Copy the script's folder to your `/Image-Line/FL Studio/Settings/Hardware/` directory.
+2. Copy the script's folder to your `/Image-Line/FL Studio/Settings/Hardware/` directory. [See Figure 1]
 
 3. Launch FL Studio and navigate to MIDI Settings. Set the following options:
 
@@ -25,3 +25,9 @@ The set-up process is now complete.
 # Where to from here:
 
 [-> Basic Usage](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage)
+
+# Images
+
+Figure 1: The Extract Location on Windows
+
+![A screenshot of Windows Explorer showing the location where the script should be extracted.](https://i.imgur.com/yQFEFZI.png)
