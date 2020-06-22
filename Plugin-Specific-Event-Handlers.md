@@ -4,7 +4,7 @@ This Script has the capability to handle events differently when certain Plugins
 
 This functionality is extremely unreliable due to limitations in FL Studio's scripting API. Currently, it relies on using the name of the active window, rather than the name of the plugin driving the active window, which means that if you rename a plugin, the functionality will break. 
 
-Make some noise on [this post](https://forum.image-line.com/viewtopic.php?f=1994&t=231408#p1505966) on Image-Line's forum to help get this functionality added as soon as possible. (REMEMBER TO BE NICE!!! They won't add it if they don't like us.)
+Fortunately, Image-Line is adding this functionality to FL Studio 20.7.2, so when that update arrives, I will release an update for this script adding support for it.
 
 # Built-In Plugin Handlers
 
