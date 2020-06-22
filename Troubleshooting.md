@@ -6,7 +6,7 @@ If you are running into issues using your controller, please use this guide to a
 
  - Do you have the InControl and Basic Mode scripts assigned correctly?
 
- - Are you using the latest version of FL Studio? In the Script Output window, a warning will appear at the top of the output if the MIDI Scripting API is out of date. See [Figure 1]()
+ - Are you using the latest version of FL Studio? In the Script Output window, a warning will appear at the top of the output if the MIDI Scripting API is out of date. See [Figure 1](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Troubleshooting#figure-1-running-the-script-in-an-outdated-version-of-the-fl-studio-api)
 
 [I'll add some more help with troubleshooting later.]
 
