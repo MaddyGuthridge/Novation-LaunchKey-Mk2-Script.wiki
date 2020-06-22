@@ -8,7 +8,7 @@ Note: In order to receive automatic updates through GitHub, follow the instructi
 
 2. Copy the script's folder to your `/Image-Line/FL Studio/Settings/Hardware/` directory. [See Figure 1](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Installation-and-Set-up#figure-1-the-extract-location-on-windows)
 
-3. Launch FL Studio and navigate to MIDI Settings. Set the following options:
+3. Launch FL Studio and navigate to MIDI Settings. Set the following options [See Figure 2](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Installation-and-Set-up#figure-2-midi-configuration):
 
      - Device: `Launchkey MK2 49`; Controller: `LaunchKey Mk2 (user)`
 
@@ -31,3 +31,7 @@ The set-up process is now complete.
 ## Figure 1: The Extract Location on Windows
 
 ![A screenshot of Windows Explorer showing the location where the script should be extracted.](https://i.imgur.com/yQFEFZI.png)
+
+## Figure 2: MIDI Configuration
+
+![A Screenshot of FL Studio's MIDI Out Settings, showing which devices should be mapped to which scripts.](https://i.imgur.com/xcf0Ows.png)
