@@ -6,7 +6,7 @@ If you are running into issues using your controller, please use this guide to a
 
  - Do you have the InControl and Basic Mode scripts assigned correctly?
 
- - Are you using the latest version of FL Studio?
+ - Are you using the latest version of FL Studio? In the Script Output window, a warning will appear at the top of the output if the MIDI Scripting API is out of date.
 
 [I'll add some more help with troubleshooting later.]
 
