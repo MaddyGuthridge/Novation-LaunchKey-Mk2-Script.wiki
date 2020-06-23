@@ -16,7 +16,13 @@ Note: In order to receive automatic updates through GitHub, follow the instructi
 
 4. In the script's folder, open `config.py` in any text editor (not in the Python interpreter) and edit the constants `DEVICE_PORT_BASIC` and `DEVICE_PORT_EXTENDED` to match those shown in FL Studio. Save and close the file.
 
-5. Restart FL Studio. A rainbow-coloured light pattern should appear, indicating a successful connection. If this doesn't occur, please check the script outputs for any warnings/errors that may have occurred. You may need to update FL Studio.
+5. Restart FL Studio. A coloured light pattern should appear. Check the following list for the colours.
+
+     - Rainbow: Successful initialisation
+
+     - Red: Unsuccessful initialisation. Please update FL Studio.
+
+     - Green: An update to the script is available. Navigate to this repository to install it. [Note that this functionality is currently not enabled due to missing modules in FL Studio's Python implementation.]
 
 
 
