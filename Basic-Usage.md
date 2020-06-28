@@ -34,6 +34,22 @@ Generic next/previous button. Used to change channels in the channel rack and mi
 
 In `config.py`, a shift button can be set (`SHIFT_BUTTON`). By default, this is the loop button. Holding this while pressing other buttons can produce alternative actions, which are listed below.
 
+# Tempo
+
+The top right (circular) pad functions as a tempo button and can perform various functions to do with tempo.
+
+## Beat Indicator
+
+When FL Studio's transport is playing, the tempo button flashes with the beat. The colour changes based on the current loop mode.
+
+## Metronome
+
+When you tap the tempo button, it toggles the metronome. The tempo button glows a dull grey when the metronome is active.
+
+## Tempo tapper
+
+When you double-tap the tempo button, it enters tempo tapper mode and glows pink. When this is active, use the button as a tempo tapper. Double-tap the button again to leave this mode.
+
 ## Window Switcher
 
 When the shift button is pressed, some drum pads light up. Pressing these buttons switches FL Studio windows as listed below:
@@ -53,14 +69,6 @@ When the shift button is pressed, some drum pads light up. Pressing these button
 # Plugin-Specific Controls
 
 See [the main article](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Specific-Event-Handlers)
-
-# Passive Controls
-
-Some controls don't require interaction to function. They are listed here.
-
-## Beat Indicator
-
-When FL Studio's transport is playing, the upper button flashes with the beat. The colour changes based on the current loop mode.
 
 # Other Controls
 
