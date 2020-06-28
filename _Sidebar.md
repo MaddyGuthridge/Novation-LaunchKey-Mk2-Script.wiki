@@ -17,3 +17,5 @@
  - [Troubleshooting](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Troubleshooting)
 
  - [Creating an issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Creating-Bug-Reports)
+
+ - [Upcoming Features](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Upcoming-Features)
