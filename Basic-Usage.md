@@ -34,9 +34,11 @@ Generic next/previous button. Used to change channels in the channel rack and mi
 
 In `config.py`, a shift button can be set (`SHIFT_BUTTON`). By default, this is the loop button. Holding this while pressing other buttons can produce alternative actions, which are listed below.
 
-## Window Switcher
+## Shift Menu
 
-When the shift button is pressed, some drum pads light up. Pressing these buttons switches FL Studio windows as listed below:
+When the shift button is pressed, some drum pads light up. Pressing these buttons perform common actions in FL Studio, including switching between windows. See [Figure 1](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage/_edit#figure-1-shift-controls)
+
+ - Top left [light blue]: Undo/redo (equivalent to pressing Ctrl+Alt+Z and Ctrl+Z on a computer keyboard)
 
  - Top right [Purple]: Previous/next window (equivalent to pressing Shift+Tab / Tab on a computer keyboard)
 
@@ -60,11 +62,11 @@ When FL Studio's transport is playing, the tempo button flashes with the beat. T
 
 ## Metronome
 
-When you tap the tempo button, it toggles the metronome. The tempo button glows a dull grey when the metronome is active.
+When you tap the tempo button, it toggles the metronome. The tempo button glows a dull grey when the metronome is active (See [Figure 2](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage/_edit#figure-2-metronome-active))
 
 ## Tempo tapper
 
-When you double-tap the tempo button, it enters tempo tapper mode and glows pink. When this is active, use the button as a tempo tapper. Double-tap the button again to leave this mode.
+When you double-tap the tempo button, it enters tempo tapper mode and glows pink (See [Figure 3](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage/_edit#figure-3-tempo-tapper-active)). When this is active, use the button as a tempo tapper. Double-tap the button again to leave this mode.
 
 # Plugin-Specific Controls
 
@@ -74,7 +76,7 @@ See [the main article](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2
 
 ## Menu Helper
 
-When a right-click or drop-down menu is active, the drum pad can be used to navigate the menu.
+When a right-click or drop-down menu is active, the drum pads can be used to navigate the menu. See [Figure 4](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage/_edit#figure-4-menu-helper)
 
 ### Light Blue
 
@@ -91,3 +93,21 @@ Close the current menu
 ### Green
 
 Accept the selected option
+
+# Figures
+
+## Figure 1: Shift Controls
+
+![Diagram of Shift Controls](https://i.imgur.com/Y4cyfnm.png)
+
+## Figure 2: Metronome Active
+
+![Diagram for when the metronome is active](https://i.imgur.com/glvu3zk.png)
+
+## Figure 3: Tempo Tapper Active
+
+![Diagram when tempo tapper is active](https://i.imgur.com/Wm9NyJj.png)
+
+## Figure 4: Menu Helper
+
+![Diagram of Menu Helper UI](https://i.imgur.com/1dtGBvX.png)
