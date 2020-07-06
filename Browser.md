@@ -1,5 +1,7 @@
 When the Browser is active, the pads can be used for navigation, and to preview samples.
 
+![Browser UI](https://i.imgur.com/cXkzzbk.png)
+
 ## Purple
 
 Next/Previous item.
