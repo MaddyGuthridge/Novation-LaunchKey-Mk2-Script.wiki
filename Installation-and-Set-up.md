@@ -6,7 +6,7 @@ Note: In order to receive automatic updates through GitHub, follow the instructi
 
 1. Download the latest script [release](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/releases).
 
-2. Copy the script's folder to your `/Image-Line/FL Studio/Settings/Hardware/` directory. [See Figure 1](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Installation-and-Set-up#figure-1-the-extract-location-on-windows)
+2. Copy the script's folder to your `/Image-Line/FL Studio/Settings/Hardware/` directory (to find where this is, go to FL Studio's File settings > User data folder). [See Figure 1](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Installation-and-Set-up#figure-1-the-extract-location-on-windows)
 
 3. Launch FL Studio and navigate to MIDI Settings. Set the following options [See Figure 2](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Installation-and-Set-up#figure-2-midi-configuration):
 
