@@ -30,6 +30,8 @@ The set-up process is now complete.
 
 ## Figure 1: The Extract Location on Windows
 
+This may be different. If you can't find this directory, check FL Studio's User data folder under File Settings.
+
 ![A screenshot of Windows Explorer showing the location where the script should be extracted.](https://i.imgur.com/yQFEFZI.png)
 
 ## Figure 2: MIDI Configuration
