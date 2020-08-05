@@ -30,6 +30,16 @@ Toggle Recording.
 
 Generic next/previous button. Used to change channels in the channel rack and mixer, as well as navigate presets in some plugins.
 
+# InControl Modes
+
+The script uses InControl modes to control where commands will be processed. When InControl mode is active (InControl lights on), commands will be directed towards FL Studio windows. When it isn't (InControl lights off), commands will be directed towards plugins.
+
+These can be set individually for faders, knobs and drum pads. On the 25-key model, the fader is linked to the InControl mode of the knobs.
+
+See also:
+ - [Plugin Processors](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Controls)
+ - [Window Processors](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FL-Window-Controls)
+
 # Shift Controls
 
 In `config.py`, a shift button can be set (`SHIFT_BUTTON`). By default, this is the loop button. Holding this while pressing other buttons can produce alternative actions, which are listed below.
@@ -67,10 +77,6 @@ When you tap the tempo button, it toggles the metronome. The tempo button glows 
 ## Tempo tapper
 
 When you double-tap the tempo button, it enters tempo tapper mode and glows pink (See [Figure 3](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage/#figure-3-tempo-tapper-active)). When this is active, use the button as a tempo tapper. Double-tap the button again to leave this mode.
-
-# Plugin-Specific Controls
-
-See [the main article](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Specific-Event-Handlers)
 
 # Other Controls
 
