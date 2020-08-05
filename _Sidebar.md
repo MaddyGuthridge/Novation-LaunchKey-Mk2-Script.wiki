@@ -4,15 +4,13 @@
 
  - [Basic Usage](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage)
 
+ - [FL Window Controls](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FL-Window-Controls)
      - [Channel Rack](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Channel-Rack)
-
      - [Mixer](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Mixer)
-
      - [Browser](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Browser)
 
-     - [Plugin-Specific Event Handlers](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Specific-Event-Handlers)
-
-         - [FPC](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FPC-Plugin-Handler)
+ - [Plugin Controls](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Controls)
+     - [FPC](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FPC-Plugin-Handler)
 
  - [Troubleshooting](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Troubleshooting)
 
