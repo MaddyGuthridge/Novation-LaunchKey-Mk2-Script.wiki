@@ -10,7 +10,7 @@ The drum pads allow for advanced control of channels and Grid Bits. There are tw
 
 ## Normal Mode
 
-![Diagram of Normal Mode Functions](https://i.imgur.com/hgyajIp.png)
+![Diagram of Normal Mode Functions](https://i.imgur.com/lM6gQAH.png)
 
 ### Channel Selection
 
