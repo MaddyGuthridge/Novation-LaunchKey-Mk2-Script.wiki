@@ -52,6 +52,10 @@ When the shift button is pressed, some drum pads light up. Pressing these button
 
  - Top right [Purple]: Previous/next window (equivalent to pressing Shift+Tab / Tab on a computer keyboard)
 
+ - Top centre [Green]: Save project
+
+ - Bottom right [Dark blue]: Open plugin picker
+
 1. Green: Switch to Playlist
 
 2. Red: Switch to Channel rack
@@ -104,7 +108,7 @@ Accept the selected option
 
 ## Figure 1: Shift Controls
 
-![Diagram of Shift Controls](https://i.imgur.com/Y4cyfnm.png)
+![Diagram of Shift Controls](https://i.imgur.com/CEnZBZ0.png)
 
 ## Figure 2: Metronome Active
 
