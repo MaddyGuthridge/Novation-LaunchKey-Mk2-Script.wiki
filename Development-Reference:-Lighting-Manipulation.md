@@ -66,7 +66,7 @@ Using `lightingconsts.colours.getClosestInt()` with an rgb value, returns the co
 
 This object contains information and functions for manipulating the lights on the controller. It is passed to `redraw()` function in event processor modules.
 
-## `LightMap.setPadColour()`: Set the colour of a drum pad.
+## `LightMap.setPadColour()`: Set the colour of a drum pad
 
 Arguments:
  - x (int): The x coordinate of the drum pad.
@@ -94,4 +94,76 @@ lights.setPadColour(7, 1, lightingconsts.colous["TEAL"], lightingconsts.MODE_PUL
 ```py
 # Set the 5th top drum pad to flash between pink and blue.
 lights.setPadColour(4, 0, lightingconsts.colous["PINK"], lightingconsts.colours["BLUE"])
+```
+
+## `LightMap.setFromMatrix()`: Set  lights using up to a 9x2 list of lists containing colours
+
+Arguments:
+ - map: the matrix to set from. Can be up to 9x2 (but should usually be 8x2 so that the circular pads aren't drawn over).
+ - state: the light mode to set using (or another colour to set as flashing between colours). See above.
+ - override (bool): whether to override the existing lights. Defaults to False.
+
+Example usage:
+
+```py
+# Set every drum pad to purple (since it's the best colour), pulsing and overriding all other lights.
+# Create the array
+colour_map = [ [ lightingconsts.colours["PURPLE"] ]*2 ]*8
+lights.setFromMatrix(colour_map, lightingconsts.MODE_PULSE, True)
+```
+
+## Solidifying drum pads
+
+If you haven't drawn on a drum pad, but don't want it to be overwritten by anything, you can solidify it.
+
+### `LightMap.solidifyPad()`: Solidifies a single drum pad
+
+Arguments:
+ - x: x coordinate
+ - y: y coordinate
+
+
+### `LightMap.solidifyColumn()`: Solidifies a column of drum pads
+
+Arguments:
+ - x: x coordinate
+
+
+### `LightMap.solidifyRow()`: Solidifies a row of drum pads
+
+Arguments:
+ - y: y coordinate
+
+
+### `LightMap.solidifyAll()`: Solidifies all drum pads (excepting circular ones)
+
+It is recommended that you call this function at the end of your redraw functions to prevent other event handlers from drawing after yours.
+
+## Adding animations to light drawing
+
+It is possible to add animations to your drawings by using the animation tick. The animation tick value is incremented every redraw cycle and represents the number of ticks since a refresh. Animations can be created using statements such as the following:
+```py
+# Drawn in first frame
+if internal.window.getAnimationTick() >= 0:
+   lights.setPadColour(0, 0, lightingconsts.colous["ORANGE"])
+# Drawn in second frame
+if internal.window.getAnimationTick() >= 1:
+   lights.setPadColour(1, 1, lightingconsts.colous["RED"])
+   lights.setPadColour(2, 0, lightingconsts.colous["LIME"])
+# Etc....
+```
+
+In some cases it may be simpler to use a loop.
+```py
+# Draw animation on top row.
+for i in range(8):
+    if i <= internal.window.getAnimationTick():
+        lights.setPadColour(i, 0, lightingconsts.colours["RED"])
+```
+
+### Resetting the animation tick
+
+If the user performs an action that requires a reset of the animation tick, you can do so with the following function call:
+```py
+internal.window.resetAnimationTick()
 ```
