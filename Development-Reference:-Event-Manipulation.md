@@ -4,7 +4,9 @@ This page provides an overview of the methods available to manipulate MIDI event
 
 This object represents a MIDI event as well as information about how it has been handled by the script.
 
-## Getting information about an event. Don't edit these variables (or you'll break stuff).
+## Getting information about an event.
+
+Don't edit these variables (or you'll break stuff).
 
 ### `ParsedEvent.type`: The type of event (eg a drum pad, a fader, or some other type)
 
