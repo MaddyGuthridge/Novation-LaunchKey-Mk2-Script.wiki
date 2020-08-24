@@ -1,5 +1,7 @@
 When writing a plugin processor, there are some required variables and functions that need to be included in order for the processor to able to function.
 
+You can copy `pluginprocessors > _template.py` for a template for plugin processors.
+
 # Script requirements
 
 ## `PLUGINS`
