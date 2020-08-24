@@ -4,7 +4,7 @@ This page provides an overview of the methods available to manipulate MIDI event
 
 -> [Acting on events](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Event-Manipulation#acting-on-events)
 
--> [Editing events](hhttps://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Event-Manipulation#editing-events)
+-> [Editing events](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Event-Manipulation#editing-events)
 
 # Object: `ParsedEvent`
 
