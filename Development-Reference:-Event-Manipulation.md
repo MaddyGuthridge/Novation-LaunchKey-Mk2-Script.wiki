@@ -1,10 +1,16 @@
 This page provides an overview of the methods available to manipulate MIDI events inside event processor modules. These can be used to integrate the script with plugins or FL Studio windows, as well as add note input modes.
 
+-> [Getting information about an event](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Event-Manipulation#getting-information-about-an-event)
+
+-> [Acting on events](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Event-Manipulation#acting-on-events)
+
+-> [Editing events](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Event-Manipulation#acting-on-events)
+
 # Object: `ParsedEvent`
 
 This object represents a MIDI event as well as information about how it has been handled by the script.
 
-## Getting information about an event.
+## Getting information about an event
 
 Don't edit these variables (or you'll break stuff).
 
