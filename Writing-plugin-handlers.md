@@ -19,3 +19,23 @@ elif internal.window.active_plugin == "Sausage Fattener":
 # `process()`
 
 This function processes events when a plugin in the `PLUGINS` list is active. It receives a ParsedEvent as a parameter. You should do all of your processing of events in this function, or in subfunctions called by it.
+
+# `redraw()`
+
+This function is called to redraw lights when a plugin in the `PLUGINS` list is active. It receives  a LightMap as a parameter. You should do all your redrawing in this function, or in subfunctions called by it.
+
+# `topPluginStart()`
+
+This function is called when a plugin in the `PLUGINS` list becomes the top-most plugin. Use it to set things such as extended modes, or to set internal variables used by your script.
+
+# `topPluginEnd()`
+
+This function is called when a plugin in the `PLUGINS` list stops being the top-most plugin. Use it to do things such as revert extended modes, or to reset internal variables used by your script.
+
+# `activeStart()`
+
+This function is called when a plugin in the `PLUGINS` list becomes the top-most window (including FL Studio windows). This implies (but doesn't guarantee) that the plugin's configuration window is open.
+
+# `activeEnd()`
+
+This function is called when a plugin in the `PLUGINS` list stops being the top-most window (including FL Studio windows).
