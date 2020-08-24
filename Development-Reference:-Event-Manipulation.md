@@ -8,7 +8,7 @@ This page provides an overview of the methods available to manipulate MIDI event
 
 # Object: `ParsedEvent`
 
-This object represents a MIDI event as well as information about how it has been handled by the script.
+This object represents a MIDI event as well as information about how it has been handled by the script. It is passed to `process()` functions inside event processor modules.
 
 ## Getting information about an event
 
