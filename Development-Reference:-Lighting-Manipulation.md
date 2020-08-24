@@ -76,7 +76,7 @@ Arguments:
      - MODE_ON: Normal
      - MODE_OFF: Off
      - MODE_PULSE: Pulsing
-     - Negative colour: Flashing with the that colour.
+     - Colour: Flashing with that colour.
  - override (bool): Whether to override the current lighting colour and mode. Defaults to False. Don't use this unless you have to.
 
 Example usage:
@@ -93,5 +93,5 @@ lights.setPadColour(7, 1, lightingconsts.colous["TEAL"], lightingconsts.MODE_PUL
 
 ```py
 # Set the 5th top drum pad to flash between pink and blue.
-lights.setPadColour(4, 0, lightingconsts.colous["PINK"], -lightingconsts.colours["BLUE"])
+lights.setPadColour(4, 0, lightingconsts.colous["PINK"], lightingconsts.colours["BLUE"])
 ```
