@@ -12,6 +12,14 @@
  - [Plugin Controls](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Controls)
      - [FPC](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FPC-Plugin-Handler)
 
+ - [Devlopment Reference](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference)
+     - [Event Manipulation](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Event-Manipulation)
+     - [Lighting Manipulation](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Lighting-Manipulation)
+     - [Miscellaneous Functionality](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Miscellaneous-Functionality)
+     - [Processor Helpers](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Processor-Helpers)
+     - [Writing Plugin Handlers](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Writing-Plugin-Handlers)
+     - [Writing Note Handlers](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Writing-Note-Handlers)
+
  - [Troubleshooting](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Troubleshooting)
 
  - [Creating an issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Creating-Bug-Reports)
