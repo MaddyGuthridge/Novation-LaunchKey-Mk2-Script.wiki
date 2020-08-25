@@ -1,5 +1,9 @@
 This page provides an overview of the methods available to manipulate the lights on the controller.
 
+-> [Module: `lightingconsts`](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Lighting-Manipulation#module-lightingconsts)
+
+-> [Object: `lightmap`](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Lighting-Manipulation#object-lightmap)
+
 # Module: `lightingconsts`
 
 This object allows for access to various constants used for lighting. Use it to get colours, and lists of colours, and lighting modes.
