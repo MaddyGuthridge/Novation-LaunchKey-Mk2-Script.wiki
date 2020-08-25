@@ -1,0 +1,1 @@
+The Slicex and Fruity Slicer plugin handler uses keyswitches to trigger slices. Currently, it can only trigger the first 8 available slices.
