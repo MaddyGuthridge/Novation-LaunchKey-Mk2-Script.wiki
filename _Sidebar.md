@@ -11,6 +11,8 @@
 
  - [Plugin Controls](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Controls)
      - [FPC](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FPC-Plugin-Handler)
+     - [Slicex](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Slicex-Fruity-Slicer)
+     - [Spitfire BBCSO](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Spitfire-Audio-BBC-Symphony-Orchestra)
 
  - [Devlopment Reference](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference)
      - [Event Manipulation](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Event-Manipulation)
