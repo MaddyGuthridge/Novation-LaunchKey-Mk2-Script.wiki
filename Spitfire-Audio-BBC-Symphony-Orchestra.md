@@ -1,0 +1,1 @@
+The Spitfire BBCSO plugin handler handles events when the BBCSO plugin is active. Its primary function is to add keyswitches to the drum pads. The layout matches that of the plugin's keyswitches, and gives access to the first 16 articulation modes when the triggers are set to their default values.
