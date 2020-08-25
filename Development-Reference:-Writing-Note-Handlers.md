@@ -50,6 +50,22 @@ This function is called when the note mode is set as active. Use it to perform a
 
 This function is called when the note mode is made inactive. Use it to reset any internal variables, or perform functions like setting extended modes.
 
+# Mapping to multiple notes
+
+In order to map a single note to multiple notes, you can use the object `internal.notesDown`. This is particularly useful for chords.
+
+## `noteOn()`
+
+This function is used to add a set of notes. It takes an `ExtensibleNote` object as an argument. Note that the root note of an ExtensibleNote object is not pressed, and thus should not be handled by the script (unless it is also included as an extended note).
+
+## `noteOff()`
+
+This function is used to lift up any keys associated with a particular root note. It takes a RawEvent as an argument.
+
+## `allNotesOff()`
+
+This function releases all keys that have been pressed by the script. 
+
 # Adding your processor to the script
 
 To add your note processor to the script, open `noteprocessors > processnotes.py` and add the name of your file (without the .py) to the `imports` list. Make sure the file is located within the `noteprocessors` directory.
