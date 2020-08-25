@@ -60,7 +60,8 @@ snapped_value = processorhelpers.snap(0.53, 0.5)
 ```py
 # Take a MIDI value, convert it to a float and snap it to 50% if it's within range.
 send_value = processorhelpers.snap(processorhelpers.toFloat(command.value), 0.5)
-# Since the snap function returns the unsnapped value if a snapping didn't occur, we can use this value in most FL Studio functions directly.
+# Since the snap function returns the unsnapped value if a snapping didn't occur,
+# we can use this value in most FL Studio functions directly.
 ```
 
 ### `didSnap()`
@@ -85,6 +86,10 @@ This object allows you to create a note with several other "linked" notes attach
 Arguments:
  - Root note (RawEvent, ParsedEvent, or FLMidiMsg): The note which triggered the set of notes.
  - Extended notes (list of RawEvents): The set of notes that were triggered.
+
+## Example usage
+
+For example usage, please refer to the development reference for creating note processors.
 
 # Object `keyswitches`
 
