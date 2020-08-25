@@ -1,5 +1,13 @@
 The `processorhelpers` module contains useful classes and functions for processing events.
 
+-> [Class: `UiModeHandler`](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Processor-Helpers#class-uimodehandler)
+
+-> [Value snapping](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Processor-Helpers#value-snapping)
+
+-> [Class `ExtensibleNote`](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Processor-Helpers#class-extensiblenote)
+
+-> [Object `keyswitches`](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Processor-Helpers#object-keyswitches)
+
 # Class `UiModeHandler`
 
 This class can be used to manage menu layers. You can use it if your processor has multiple menu modes that can be toggled and switched through. This function doesn't manage the implementation of those modes or control how the modes are switched between, so much of the implementation has been left up to the person using it.
