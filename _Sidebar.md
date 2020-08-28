@@ -3,6 +3,7 @@
  - [Installation and Set-up](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Installation-and-Set-up)
 
  - [Basic Usage](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage)
+     - [Shift Menus](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Shift-Menus)
 
  - [FL Window Controls](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FL-Window-Controls)
      - [Channel Rack](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Channel-Rack)
