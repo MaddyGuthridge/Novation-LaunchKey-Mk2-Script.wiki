@@ -11,7 +11,9 @@ Fortunately, Image-Line is adding this functionality to FL Studio 20.7.2, so whe
 # Built-In Plugin Handlers
 
  - [FPC (Fruity Pad Controller)](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FPC-Plugin-Handler)
+ - [Slicex, Fruity Slicer](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Slicex-Fruity-Slicer)
+ - [Spitfire BBC Symphony Orchestra](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Spitfire-Audio-BBC-Symphony-Orchestra)
 
 # Writing Custom Plugin Handlers for your own Plugins
 
-Due to the modularity of this system, writing your own handlers for plugins shouldn't be too challenging. I will add a Wiki page outlining this soon. 
+See the [development reference](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference)
