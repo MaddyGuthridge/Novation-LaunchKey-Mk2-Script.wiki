@@ -2,7 +2,7 @@ This note input mode snaps notes to the closest notes in a scale.
 
 # Initialisation
 
-When the mode is first triggered, some options are presented for choosing a scale. They are sorted by scale type. When a scale type is selected, the scales it contains are displayed on the bottom row. The types of scales, and their scales are as follows:
+When the mode is triggered, some options are presented for choosing a scale. They are sorted by scale type. When a scale type is selected, the scales it contains are displayed on the bottom row. The types of scales, and their scales are as follows:
 
 1. Major
      - Major
