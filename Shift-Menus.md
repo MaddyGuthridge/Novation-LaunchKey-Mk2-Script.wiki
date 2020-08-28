@@ -6,7 +6,7 @@ Certain buttons can trigger menus when pressed.
 
 # Main Shift Menu
 
-When the shift button is pressed, some drum pads light up. Pressing these buttons perform common actions in FL Studio, including switching between windows. See [Figure 1]().
+When the shift button is pressed, some drum pads light up. Pressing these buttons perform common actions in FL Studio, including switching between windows. See [Figure 1](#figure-1-shift-controls).
 
 ## Drum Pads
 
