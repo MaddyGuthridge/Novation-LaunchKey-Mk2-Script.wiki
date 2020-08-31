@@ -31,6 +31,9 @@ When the mode is triggered, some options are presented for choosing a scale. The
     - Aeolian
     - Locrian
 
+When no scale mode is selected, the lower-left drum pad can be used to toggle whether non-scale notes should be snapped or ignored.
+If the light is pink, notes will be snapped to the scale. If it is red, non-scale notes will be ignored.
+
 As well as these options, a custom scale can be entered by pressing the green (top right) drum pad. When this is active, press any notes to add them to the scale. Press it again to begin using that scale mode. Press it after already selecting a scale to add notes to that scale (the first note you press must be the root note).
 
 While the setup is active, you can press a key to select the root note for the scale. Once the script has a root note and a scale type, it will finish its setup and begin snapping notes.
