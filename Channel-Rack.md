@@ -12,6 +12,8 @@ The drum pads allow for advanced control of channels and Grid Bits. There are tw
 
 ![Diagram of Normal Mode Functions](https://i.imgur.com/lM6gQAH.png)
 
+Note that as of v2.1, the UI mode switcher has been moved to the upper circular button.
+
 ### Channel Selection
 
 The light-blue pads on the left can be used to select the previous/next channel.
@@ -27,6 +29,8 @@ The pulsing green button (bottom right) opens the piano roll for the selected tr
 ## Grid Bit Mode
 
 ![Diagram of Grid Bit Mode Functions](https://i.imgur.com/vDZTAvy.png)
+
+Note that as of v2.1, the UI mode switcher has been moved to the upper circular button.
 
 ### Top Row
 
