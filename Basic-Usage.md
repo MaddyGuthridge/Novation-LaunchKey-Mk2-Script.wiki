@@ -48,7 +48,7 @@ When certain buttons are pressed, menus are displayed to control various feature
 
 ## Menu Helper
 
-When a right-click or drop-down menu is active, the drum pads can be used to navigate the menu. See [Figure 3](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage/#figure-3-menu-helper)
+When a right-click or drop-down menu is active, the drum pads can be used to navigate the menu. See [Figure 1](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage/#figure-1-menu-helper)
 
 ### Light Blue
 
@@ -68,14 +68,6 @@ Accept the selected option
 
 # Figures
 
-## Figure 1: Metronome Active
-
-![Diagram for when the metronome is active](https://i.imgur.com/glvu3zk.png)
-
-## Figure 2: Tempo Tapper Active
-
-![Diagram when tempo tapper is active](https://i.imgur.com/Wm9NyJj.png)
-
-## Figure 3: Menu Helper
+## Figure 1: Menu Helper
 
 ![Diagram of Menu Helper UI](https://i.imgur.com/1dtGBvX.png)
