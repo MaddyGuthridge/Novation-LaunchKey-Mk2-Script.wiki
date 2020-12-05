@@ -44,22 +44,6 @@ See also:
 
 When certain buttons are pressed, menus are displayed to control various features. See [Shift Menus](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Shift-Menus)
 
-# Tempo
-
-The top right (circular) pad functions as a tempo button and can perform various functions to do with tempo.
-
-## Beat Indicator
-
-When FL Studio's transport is playing, the tempo button flashes with the beat. The colour changes based on the current loop mode.
-
-## Metronome
-
-When you tap the tempo button, it toggles the metronome. The tempo button glows a dull grey when the metronome is active (See [Figure 1](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage/#figure-1-metronome-active))
-
-## Tempo tapper
-
-When you double-tap the tempo button, it enters tempo tapper mode and glows pink (See [Figure 2](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage/#figure-2-tempo-tapper-active)). When this is active, use the button as a tempo tapper. Double-tap the button again to leave this mode.
-
 # Other Controls
 
 ## Menu Helper
