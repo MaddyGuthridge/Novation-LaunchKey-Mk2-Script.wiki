@@ -36,7 +36,7 @@ This function is called when a plugin in the `PLUGINS` list becomes the top-most
 
 This function is called when a plugin in the `PLUGINS` list stops being the top-most plugin. Use it to do things such as revert extended modes, or to reset internal variables used by your script.
 
-# `activeStart()`
+## `activeStart()`
 
 This function is called when a plugin in the `PLUGINS` list becomes the top-most window (including FL Studio windows). This implies (but doesn't guarantee) that the plugin's configuration window is open.
 
