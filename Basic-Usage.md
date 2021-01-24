@@ -20,7 +20,7 @@ This should be pretty self-explanatory. Double press these to double the speed o
 
 Toggle Loop Mode.
 
-See also: [Shift Menu](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Shift-Menus#main-shift-menu)
+See also: [Shift Menu](/Shift-Menus.md#main-shift-menu)
 
 ## Record
 
@@ -37,18 +37,18 @@ The script uses InControl modes to control where commands will be processed. Whe
 These can be set individually for faders, knobs and drum pads. On the 25-key model, the fader is linked to the InControl mode of the knobs.
 
 See also:
- - [Plugin Processors](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Controls)
- - [Window Processors](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FL-Window-Controls)
+ - [Plugin Processors](/Plugins/Plugin-Controls.md)
+ - [Window Processors](/Windows/FL-Window-Controls.md)
 
 # Shift Menus
 
-When certain buttons are pressed, menus are displayed to control various features. See [Shift Menus](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Shift-Menus)
+When certain buttons are pressed, menus are displayed to control various features. See [Shift Menus](/Shift-Menus.md)
 
 # Other Controls
 
 ## Menu Helper
 
-When a right-click or drop-down menu is active, the drum pads can be used to navigate the menu. See [Figure 1](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage/#figure-1-menu-helper)
+When a right-click or drop-down menu is active, the drum pads can be used to navigate the menu. See [Figure 1](#figure-1-menu-helper)
 
 ### Light Blue
 
