@@ -1,12 +1,12 @@
 The `processorhelpers` module contains useful classes and functions for processing events.
 
--> [Class: `UiModeHandler`](#class-uimodehandler)
+-> [Class: `UiModeHandler`](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Processor-Helpers#class-uimodehandler)
 
--> [Value snapping](#value-snapping)
+-> [Value snapping](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Processor-Helpers#value-snapping)
 
--> [Class `ExtensibleNote`](#class-extensiblenote)
+-> [Class `ExtensibleNote`](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Processor-Helpers#class-extensiblenote)
 
--> [Object `keyswitches`](#object-keyswitches)
+-> [Object `keyswitches`](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Processor-Helpers#object-keyswitches)
 
 # Class `UiModeHandler`
 

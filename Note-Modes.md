@@ -2,9 +2,9 @@ Pressing the lower circular drum pad opens a menu to select from various note in
 
  - **Default**. The default note input mode.
 
- - [**Scale Mode**](/Scale-Snapping.md) [Yellow]. Snaps notes to the closest note in a scale.
+ - [**Scale Mode**](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/[Note-Mode]-Scale) [Yellow]. Snaps notes to the closest note in a scale.
 
- - [**Chord Mode**](/Chord-Input.md) [Teal]. Turns individual notes into full chords, with a small amount of randomness to spice things up.
+ - [**Chord Mode**](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/[Note-Mode]-Chord) [Teal]. Turns individual notes into full chords, with a small amount of randomness to spice things up.
 
  - **Omni Mode** [Purple]. Maps the drum pads and notes to channels on the channel rack. Drum pads can be used to trigger the first 16 channels. Notes trigger channels as per FL Studio's default Omni Mode. Note that in order for this to work, you must set FL Studio's Omni preview channel to 14.
 

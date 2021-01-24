@@ -4,10 +4,10 @@ See also: [FL Window Controls](https://github.com/MiguelGuthridge/Novation-Launc
 
 # Built-In Plugin Handlers
 
- - [FPC (Fruity Pad Controller)](/FPC.md)
- - [Slicex, Fruity Slicer](/Slicex-Fruity-Slicer.md)
- - [Spitfire BBC Symphony Orchestra](/Spitfire-Audio-BBC-Symphony-Orchestra.md)
+ - [FPC (Fruity Pad Controller)](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FPC-Plugin-Handler)
+ - [Slicex, Fruity Slicer](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Slicex-Fruity-Slicer)
+ - [Spitfire BBC Symphony Orchestra](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Spitfire-Audio-BBC-Symphony-Orchestra)
 
 # Writing Custom Plugin Handlers for your own Plugins
 
-See the [development reference](/./Development/Development-Reference.md).
+See the [development reference](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference)

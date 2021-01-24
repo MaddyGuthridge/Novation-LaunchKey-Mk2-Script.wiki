@@ -4,10 +4,10 @@ This wiki outlines how to use the controller with FL Studio to streamline and im
 
 # Quick Links:
 
- - [Installation and Set-up](/Installation-and-Set-up.md)
+ - [Installation and Set-up](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Installation-and-Set-up)
 
- - [Basic Usage](/Basic-Usage.md)
+ - [Basic Usage](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage)
 
- - [Troubleshooting](/Troubleshooting.md)
+ - [Troubleshooting](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Troubleshooting)
 
  - [Discord Server](https://discord.gg/BvXqq3w)

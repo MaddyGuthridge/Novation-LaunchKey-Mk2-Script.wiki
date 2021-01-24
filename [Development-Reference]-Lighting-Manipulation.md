@@ -1,8 +1,8 @@
 This page provides an overview of the methods available to manipulate the lights on the controller.
 
--> [Module: `lightingconsts`](#module-lightingconsts)
+-> [Module: `lightingconsts`](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Lighting-Manipulation#module-lightingconsts)
 
--> [Object: `lightmap`](#object-lightmap)
+-> [Object: `lightmap`](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference:-Lighting-Manipulation#object-lightmap)
 
 # Module: `lightingconsts`
 

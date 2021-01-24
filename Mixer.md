@@ -14,8 +14,8 @@ The buttons below the faders can be used to mute or solo tracks. Pressing a butt
 
 # Record Button
 
-When the Mixer is active, the [default functionality](/./Basic-Usage.md#record) of the record button is overridden. When pressed, it arms the selected track for recording.
+When the Mixer is active, the [default functionality](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage#record) of the record button is overridden. When pressed, it arms the selected track for recording.
 
 # Passive Controls
 
-When playback is active, a Peak Metre is shown on the pads for the currently selected track.
+When transport is active, a Peak Metre is shown on the pads for the currently selected track.
