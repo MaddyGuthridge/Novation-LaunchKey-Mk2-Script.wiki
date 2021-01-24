@@ -1,32 +1,32 @@
 # Index:
 
- - [Installation and Set-up](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Installation-and-Set-up)
+ - [Installation and Set-up](Installation-and-Set-up.md)
 
- - [Basic Usage](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Basic-Usage)
-     - [Shift Menus](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Shift-Menus)
+ - [Basic Usage](Basic-Usage.md)
+     - [Shift Menus](Shift-Menus.md)
 
- - [FL Window Controls](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FL-Window-Controls)
-     - [Channel Rack](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Channel-Rack)
-     - [Mixer](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Mixer)
-     - [Browser](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Browser)
+ - [FL Window Controls](Windows/FL-Window-Controls.md)
+     - [Channel Rack](Windows/Channel-Rack)
+     - [Mixer](Windows/Mixer.md)
+     - [Browser](Windows/Browser.md)
 
- - [Plugin Controls](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Plugin-Controls)
-     - [FPC](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/FPC-Plugin-Handler)
-     - [Slicex](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Slicex-Fruity-Slicer)
-     - [Spitfire BBCSO](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Spitfire-Audio-BBC-Symphony-Orchestra)
+ - [Plugin Controls](Plugins/Plugin-Controls.md)
+     - [FPC](Plugins/FPC.md)
+     - [Slicex](Plugins/Slicex-Fruity-Slicer.md)
+     - [Spitfire BBCSO](Plugins/Spitfire-Audio-BBC-Symphony-Orchestra.md)
 
- - [Note Input Modes](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Note-Modes)
+ - [Note Input Modes](NoteModes/Note-Modes.md)
 
- - [Devlopment Reference](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Development-Reference)
-     - [Event Manipulation](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/[Development-Reference]-Event-Manipulation)
-     - [Lighting Manipulation](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/[Development-Reference]-Lighting-Manipulation)
-     - [Miscellaneous Functionality](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/[Development-Reference]-Miscellaneous-Functionality)
-     - [Processor Helpers](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/[Development-Reference]-Processor-Helpers)
-     - [Writing Plugin Handlers](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/[Development-Reference]-Writing-Plugin-Handlers)
-     - [Writing Note Handlers](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/[Development-Reference]-Writing-Note-Handlers)
+ - [Devlopment Reference](Development/Development-Reference.md)
+     - [Event Manipulation](Development/Event-Manipulation.md)
+     - [Lighting Manipulation](Development/Lighting-Manipulation.md)
+     - [Miscellaneous Functionality](Development/Miscellaneous-Functionality.md)
+     - [Processor Helpers](Development/Processor-Helpers.md)
+     - [Writing Plugin Handlers](Development/Writing-Plugin-Handlers.md)
+     - [Writing Note Handlers](Development/Writing-Note-Handlers.md)
 
- - [Troubleshooting](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Troubleshooting)
+ - [Troubleshooting](Troubleshooting.md)
 
- - [Creating an issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Creating-Bug-Reports)
+ - [Creating an issue](Creating-Bug-Reports.md)
 
- - [Upcoming Features](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Upcoming-Features)
+ - [Upcoming Features](Upcoming-Features.md)

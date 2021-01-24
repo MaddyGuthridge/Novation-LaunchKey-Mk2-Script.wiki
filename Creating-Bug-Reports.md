@@ -1,4 +1,4 @@
-If you believe you have found a bug or glitch in this script (and if [troubleshooting](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Troubleshooting) hasn't helped), please don't hesitate to [open an issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/issues) on the GitHub page. When doing so, please include the following information:
+If you believe you have found a bug or glitch in this script (and if [troubleshooting](Troubleshooting.md) hasn't helped), please don't hesitate to [open an issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/issues) on the GitHub page. When doing so, please include the following information:
 
  - Copies of both the script outputs (Attach these as .txt files as they can get pretty long).
 
