@@ -20,7 +20,7 @@ This should be pretty self-explanatory. Double press these to double the speed o
 
 Toggle Loop Mode.
 
-See also: [Shift Menu](/Shift-Menus.md#main-shift-menu)
+See also: [Shift Menu](Shift-Menus.md#main-shift-menu)
 
 ## Record
 
@@ -37,12 +37,12 @@ The script uses InControl modes to control where commands will be processed. Whe
 These can be set individually for faders, knobs and drum pads. On the 25-key model, the fader is linked to the InControl mode of the knobs.
 
 See also:
- - [Plugin Processors](/Plugins/Plugin-Controls.md)
- - [Window Processors](/Windows/FL-Window-Controls.md)
+ - [Plugin Processors](Plugins/Plugin-Controls.md)
+ - [Window Processors](Windows/FL-Window-Controls.md)
 
 # Shift Menus
 
-When certain buttons are pressed, menus are displayed to control various features. See [Shift Menus](/Shift-Menus.md)
+When certain buttons are pressed, menus are displayed to control various features. See [Shift Menus](Shift-Menus.md)
 
 # Other Controls
 
