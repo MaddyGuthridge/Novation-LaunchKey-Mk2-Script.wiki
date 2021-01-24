@@ -1,9 +1,9 @@
 # Index:
 
- - [Installation and Set-up](Installation-and-Set-up.md)
+ - [Installation and Set-up](Installation-and-Set-up)
 
- - [Basic Usage](Basic-Usage.md)
-     - [Shift Menus](Shift-Menus.md)
+ - [Basic Usage](Basic-Usage)
+     - [Shift Menus](Shift-Menus)
 
  - [FL Window Controls](Windows/FL-Window-Controls.md)
      - [Channel Rack](Windows/Channel-Rack)
