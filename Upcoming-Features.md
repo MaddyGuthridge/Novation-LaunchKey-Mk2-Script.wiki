@@ -6,9 +6,7 @@ These features require an update to the FL Studio Scripting API before they can 
 
 ### Plugin Parameters
 
-The ability to modify parameters of plugins from the script. This would allow for deeper integration with many plugins (both built-in and 3rd party)
-
-Make some noise here: [Image-Line Forum](https://forum.image-line.com/viewtopic.php?f=1994&t=232119)
+The ability to modify parameters of plugins from the script. This will arrive in the next update to the script! Get keen!
 
 ### Update Checker
 

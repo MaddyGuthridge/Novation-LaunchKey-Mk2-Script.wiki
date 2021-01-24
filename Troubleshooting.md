@@ -6,7 +6,7 @@ If you are running into issues using your controller, please use this guide to a
 
  - Do you have the InControl and Basic Mode scripts assigned correctly?
 
- - Are you using the latest version of FL Studio? In the Script Output window, a warning will appear at the top of the output if the MIDI Scripting API is out of date. See [Figure 1](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Troubleshooting#figure-1-running-the-script-in-an-outdated-version-of-the-fl-studio-api)
+ - Are you using the latest version of FL Studio? In the Script Output window, a warning will appear at the top of the output if the MIDI Scripting API is out of date. See [Figure 1](#figure-1-running-the-script-in-an-outdated-version-of-the-fl-studio-api)
 
 # Initialisation Patterns
 
@@ -20,7 +20,7 @@ When the device initialises, it uses set colour sequences to indicate informatio
 
 # Reporting Bugs
 
-If something seems broken, please don't hesitate to open an [issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/issues) on the GitHub page. See the Wiki guide for [creating an issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Creating-Bug-Reports). You can also join the [Discord Server](https://discord.gg/BvXqq3w) to get help.
+If something seems broken, please don't hesitate to open an [issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/issues) on the GitHub page. See the Wiki guide for [creating an issue](/Creating-Bug-Reports.md). You can also join the [Discord Server](https://discord.gg/BvXqq3w) to get help.
 
 # Images
 

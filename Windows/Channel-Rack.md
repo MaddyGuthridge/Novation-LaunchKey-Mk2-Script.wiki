@@ -2,7 +2,7 @@ When the Channel rack is active, advanced functionality is added to control chan
 
 # Faders, Knobs and Buttons
 
-The faders, knobs and buttons all have the same usage in the Channel rack as they do in the [Mixer](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/wiki/Mixer).
+The faders, knobs and buttons all have the same usage in the Channel rack as they do in the [Mixer](/Mixer.md).
 
 # Drum Pads
 
