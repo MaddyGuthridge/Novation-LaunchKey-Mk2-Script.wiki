@@ -4,10 +4,10 @@ This wiki outlines how to use the controller with FL Studio to streamline and im
 
 # Quick Links:
 
- - [Installation and Set-up](Installation-and-Set-up.md)
+ - [Installation and Set-up](Installation-and-Set-up)
 
- - [Basic Usage](Basic-Usage.md)
+ - [Basic Usage](Basic-Usage)
 
- - [Troubleshooting](Troubleshooting.md)
+ - [Troubleshooting](Troubleshooting)
 
  - [Discord Server](https://discord.gg/BvXqq3w)

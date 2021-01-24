@@ -4,10 +4,10 @@ See also: [FL Window Controls](/./Windows/FL-Window-Controls)
 
 # Built-In Plugin Handlers
 
- - [FPC (Fruity Pad Controller)](FPC.md)
- - [Slicex, Fruity Slicer](Slicex-Fruity-Slicer.md)
- - [Spitfire BBC Symphony Orchestra](Spitfire-Audio-BBC-Symphony-Orchestra.md)
+ - [FPC (Fruity Pad Controller)](FPC)
+ - [Slicex, Fruity Slicer](Slicex-Fruity-Slicer)
+ - [Spitfire BBC Symphony Orchestra](Spitfire-Audio-BBC-Symphony-Orchestra)
 
 # Writing Custom Plugin Handlers for your own Plugins
 
-See the [development reference](/./Development/Development-Reference.md).
+See the [development reference](/./Development/Development-Reference).

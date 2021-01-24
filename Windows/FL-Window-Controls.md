@@ -1,9 +1,9 @@
 When the InControl Mode for a control is on, it will be directed towards the active FL Studio window.
 
- - [Channel rack](Channel-Rack.md)
+ - [Channel rack](Channel-Rack)
 
- - [Mixer](Mixer.md)
+ - [Mixer](Mixer)
 
- - [Browser](Browser.md)
+ - [Browser](Browser)
 
-See also: [Plugin Controls](/./Plugins/Plugin-Controls.md)
+See also: [Plugin Controls](/./Plugins/Plugin-Controls)

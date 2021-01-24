@@ -20,7 +20,7 @@ When the device initialises, it uses set colour sequences to indicate informatio
 
 # Reporting Bugs
 
-If something seems broken, please don't hesitate to open an [issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/issues) on the GitHub page. See the Wiki guide for [creating an issue](/Creating-Bug-Reports.md). You can also join the [Discord Server](https://discord.gg/BvXqq3w) to get help.
+If something seems broken, please don't hesitate to open an [issue](https://github.com/MiguelGuthridge/Novation-LaunchKey-Mk2-Script/issues) on the GitHub page. See the Wiki guide for [creating an issue](Creating-Bug-Reports). You can also join the [Discord Server](https://discord.gg/BvXqq3w) to get help.
 
 # Images
 
