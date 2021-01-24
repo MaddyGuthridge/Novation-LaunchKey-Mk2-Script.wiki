@@ -14,7 +14,7 @@ The buttons below the faders can be used to mute or solo tracks. Pressing a butt
 
 # Record Button
 
-When the Mixer is active, the [default functionality](/./Basic-Usage#record) of the record button is overridden. When pressed, it arms the selected track for recording.
+When the Mixer is active, the [default functionality](Basic-Usage#record) of the record button is overridden. When pressed, it arms the selected track for recording.
 
 # Passive Controls
 

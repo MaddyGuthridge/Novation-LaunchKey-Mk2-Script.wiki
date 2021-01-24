@@ -6,4 +6,4 @@ When the InControl Mode for a control is on, it will be directed towards the act
 
  - [Browser](Browser)
 
-See also: [Plugin Controls](/./Plugins/Plugin-Controls)
+See also: [Plugin Controls](Plugin-Controls)

@@ -37,8 +37,8 @@ The script uses InControl modes to control where commands will be processed. Whe
 These can be set individually for faders, knobs and drum pads. On the 25-key model, the fader is linked to the InControl mode of the knobs.
 
 See also:
- - [Plugin Processors](Plugins/Plugin-Controls)
- - [Window Processors](Windows/FL-Window-Controls)
+ - [Plugin Processors](Plugin-Controls)
+ - [Window Processors](FL-Window-Controls)
 
 # Shift Menus
 
