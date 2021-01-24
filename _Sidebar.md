@@ -5,7 +5,7 @@
  - [Basic Usage](Basic-Usage)
      - [Shift Menus](Shift-Menus)
 
- - [FL Window Controls](Windows/FL-Window-Controls)
+ - [FL Window Controls](FL-Window-Controls)
      - [Channel Rack](Windows/Channel-Rack)
      - [Mixer](Windows/Mixer)
      - [Browser](Windows/Browser)
