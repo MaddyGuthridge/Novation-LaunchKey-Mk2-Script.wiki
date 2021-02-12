@@ -44,6 +44,127 @@ This function is called when a plugin in the `PLUGINS` list becomes the top-most
 
 This function is called when a plugin in the `PLUGINS` list stops being the top-most window (including FL Studio windows).
 
+# Interacting with plugins
+
+In order to read and modify parameters in plugins, the `pluginswrapper` module should be imported. Note that although the same functionality can be achieved using the built-in `plugins module, the wrapper provides additional feature to ease development.
+
+## `getParamIndexByName()`
+
+Returns the index of a parameter in a plugin given the name of the parameter.
+
+Arguments:
+
+ - *name (str)*: Name of the parameter to find.
+ - *plugin_index (optional)*
+    *  *(int)*: Plugin index to search. Use -1 for currently-selected
+        plugin's index.
+    *  *(tuple: 2 ints)*: Respectively, mixer track and plugin index to search.
+    
+ - *expected_param_index (optional, int)*: index where the parameter is expected to be. It is searched first to increase efficiency
+    
+
+Returns:
+ - *int*: Index of parameter. -1 if not found.
+
+## `setParamByName()`
+Sets a parameter in a plugin given the name of the parameter.
+
+**Arguments**:
+
+ - *name (str)*: Name of the parameter to find.
+    
+ - *value*:
+    *  *(float)*:    Value to set the parameter to.
+    *  *(int)*:      MIDI value (0-127) to set the parameter to (will be converted to a float between 0 and 1).
+    
+ - *plugin_index (optional)*
+    *  *(int)*: Plugin index to search. Use -1 for currently-selected plugin's index.
+    *  *(tuple: 2 ints)*: Respectively, mixer track and plugin index to search.
+    
+ - *expected_param_index (optional, int)*: index where the parameter is expected to be. It is searched first to increase efficiency
+    
+ - *command (ParsedEvent, optional)*: Command to add handling message to
+
+**Returns**:
+ - *int*: parameter index changed
+
+## `setParamByIndex()`
+
+Sets a parameter in a plugin given the name of the parameter.
+
+**Arguments**:
+
+ - *param_index (int)*: index where the parameter is.
+    
+ - *value*:
+    *  *(float)*: Value to set the parameter to.
+    *  *(int)*: MIDI value to set the parameter to (will be converted to a float between 0 and 1).
+    
+ - *plugin_index (optional)*
+    *  *(int)*: Plugin index to search. Use -1 for currently-selected plugin's index.
+    *  *(tuple: 2 ints)*: Respectively, mixer track and plugin index to search.
+    
+ - *command (ParsedEvent, optional)*: Command to add handling message to
+
+## `setCCParam()`
+
+Sends a MIDI CC event to the specified plugin.
+
+**Arguments**:
+
+ - *ccNum (int)*: CC Number to set.
+    
+ - *value*:
+    *  *(float)*: Value to set the parameter to.
+    *  *(int)*: MIDI value to set the parameter to (will be converted to a float between 0 and 1).
+    
+ - *plugin_index (optional)*
+    *  *(int)*: Plugin index to search. Use -1 for currently-selected plugin's index.
+    *  *(tuple: 2 ints)*: Respectively, mixer track and plugin index to search.
+    
+ - *command (ParsedEvent, optional)*: Command to add handling message to
+
+## `getParamByName()`
+Gets a parameter value in a plugin given the name of the parameter.
+
+**Arguments**:
+ - *name (str)*: Name of the parameter to find.
+    
+ - *plugin_index (optional)*
+    *  *(int)*:              Plugin index to search. Use -1 for currently-selected plugin's index.
+    *  *(tuple: 2 ints)*:    Respectively, mixer track and plugin index to search.
+    
+ - *expected_param_index* (optional, int): index where the parameter is expected to be. It is searched first to increase efficiency
+
+**Returns**:
+ - *int*: parameter value
+
+## `getParamByIndex()`
+Gets a parameter value in a plugin given the index of the parameter.
+
+**Arguments**:
+
+ - *param_index (int)*: index of the parameter.
+ - *plugin_index (optional)*
+    *  *(int)*: Plugin index to search. Use -1 for currently-selected plugin's index.
+    *  *(tuple: 2 ints)*: Respectively, mixer track and plugin index to search.
+
+**Returns**:
+ - *int*: parameter value
+
+## `getCCParam()`
+Gets a current MIDI CC value of a plugin.
+
+**Args**:
+ - *ccNum (int)*: MIDI CC number
+    
+ - *plugin_index (optional)*
+    *  *(int)*: Plugin index to search. Use -1 for currently-selected plugin's index.
+    *  *(tuple: 2 ints)*: Respectively, mixer track and plugin index to search.
+
+Returns:
+ - *int*: parameter value
+
 # Adding your processor to the script
 
 To add your plugin processor to the script, open `pluginprocessors > processplugins.py` and add the name of your file (without the .py) to the `imports` list. Make sure the file is located within the `pluginprocessors` directory.
