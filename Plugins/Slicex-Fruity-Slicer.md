@@ -1,1 +1,1 @@
-The Slicex and Fruity Slicer plugin handler uses keyswitches to trigger slices. Currently, it can only trigger the first 8 available slices.
+The Slicex and Fruity Slicer plugin handler uses keyswitches to trigger slices. Each drum pad is mapped to a slice of audio, and will trigger it when pressed. Currently, it can only trigger the first 8 available slices.
