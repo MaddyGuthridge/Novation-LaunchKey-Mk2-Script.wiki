@@ -16,6 +16,8 @@ Note: In order to receive automatic updates through GitHub, follow the instructi
 
      - Device: `MIDIIN2 (Launchkey MK2 [number of keys])`; Controller: `LaunchKey Mk2 Extension (user)`
 
+5. Ensure that the ports for the input and output ports match, i.e. the port for each port on the top panel matches the port in the bottom panel.
+
 5. In the script's folder, open `config.py` in any text editor (not in the Python interpreter) and edit the constants `DEVICE_PORT_BASIC` and `DEVICE_PORT_EXTENDED` to match those shown in FL Studio. Save and close the file.
 
 6. Restart FL Studio. A rainbow-coloured light pattern should appear. [Check here](Troubleshooting#initialisation-patterns) if the colours are different. If no lights appear, please restart your computer entirely, and if that doesn't fix it, [join the Discord Server and I'll try to help](https://discord.gg/BvXqq3w).
