@@ -4,6 +4,8 @@ If you are running into issues using your controller, please use this guide to a
 
  - Are the device ports in `config.py` configured correctly (do they match those listed in FL's MIDI Settings)?
 
+ - In FL Studio's MIDI Settings window, do the output ports (top panel) match those of the input ports (bottom panel).
+
  - Do you have the InControl and Basic Mode scripts assigned correctly?
 
  - Are you using the latest version of FL Studio? In the Script Output window, a warning will appear at the top of the output if the MIDI Scripting API is out of date. See [Figure 1](#figure-1-running-the-script-in-an-outdated-version-of-the-fl-studio-api)
